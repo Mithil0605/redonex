@@ -37,5 +37,18 @@ sudo bash launch.sh
 | Rotate Identity | Ctrl+Shift+I |
 | Quit | Ctrl+Q |
 
+
+
+Installation
+🔹 Option 1: Git Clone (Recommended)
+git clone https://github.com/Mithil0605/redonex.git
+cd redonex
+chmod +x install.sh
+./install.sh
+./launch.sh
+🔹 Option 2: APT (.deb)
+wget https://github.com/Mithil0605/redonex/releases/latest/download/redonex_pkg.deb
+sudo dpkg -i redonex_pkg.deb
+redonex
 ---
 
