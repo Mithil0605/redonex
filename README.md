@@ -50,5 +50,6 @@ chmod +x install.sh
 wget https://github.com/Mithil0605/redonex/releases/latest/download/redonex_pkg.deb
 sudo dpkg -i redonex_pkg.deb
 redonex
----
+Requirements
+sudo apt update && sudo apt install -y tor macchanger python3-pip python3-pyqt6 python3-pyqt6.qtwebengine && pip3 install stem faker requests pyqt6 pyqt6-qt6 --break-system-packages && sudo service tor start && tor --version && macchanger --version
 
