@@ -1,0 +1,75 @@
+MIT License
+
+Copyright (c) 2026 Mithil (0506hil)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+PROJECT: Redonex Browser v2.0
+AUTHOR:  Mithil (Bugcrowd: 0506hil)
+REPO:    https://github.com/0506hil/redonex  (update as applicable)
+
+DESCRIPTION:
+  Redonex is a privacy-first, isolated web browser built for Kali Linux using
+  Python, PyQt6, and Tor. It provides anonymous browsing through Tor routing
+  (clearnet + .onion), ephemeral sessions with zero persistent data, MAC
+  address randomization on launch, fake identity generation, and integrated
+  URL/file safety scanning.
+
+THIRD-PARTY COMPONENTS:
+  This project makes use of the following open-source software. Their
+  respective licenses apply to their respective codebases.
+
+  - Python 3.x          — Python Software Foundation License
+                          https://docs.python.org/3/license.html
+
+  - PyQt6               — GPL v3 / Riverbank Commercial License
+                          https://www.riverbankcomputing.com/software/pyqt/
+
+  - Qt WebEngine        — LGPL v3 / GPL v3
+                          https://doc.qt.io/qt-6/lgpl.html
+
+  - Tor (tor daemon)    — BSD 3-Clause License
+                          https://www.torproject.org/
+
+  - stem               — LGPL v3
+                          https://stem.torproject.org/
+
+  - requests            — Apache License 2.0
+                          https://github.com/psf/requests
+
+  - Faker               — MIT License
+                          https://github.com/joke2k/faker
+
+  - scapy / netifaces   — GPL v2 / MIT License (respectively)
+                          https://scapy.net/
+                          https://github.com/al45tair/netifaces
+
+PRIVACY NOTICE:
+  Redonex is designed for legitimate privacy-preserving use on systems you
+  own or are authorised to operate. The MAC randomization and Tor routing
+  features are intended to protect user privacy. The author accepts no
+  liability for misuse. Users are solely responsible for compliance with
+  applicable laws in their jurisdiction.
+
+DISCLAIMER:
+  This software is provided for educational and research purposes. It is not
+  affiliated with, endorsed by, or sponsored by the Tor Project, Qt, or any
+  other organisation named above.
